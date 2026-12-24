@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Ho ho ho! Blame the eggnog: I read 'drone' as 'prune juice,' so enjoy Grandma's gift, kid — she's got your drone and she's thrilled."
+ENTRY = "Wrong gift. Right kid. I checked twice."
 
 
 def main() -> None:
